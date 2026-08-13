@@ -11,3 +11,6 @@ compinit
 PROMPT='[%n@%m %~]$ '
 
 alias ls='ls --color=auto'
+alias hx='helix'
+
+export NIRI_CONFIG=~/.config/niri/config.kdl
