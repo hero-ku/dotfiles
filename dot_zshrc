@@ -8,4 +8,6 @@ ZSH_AUTOSUGGEST_STRATEGY=(completion)
 autoload -Uz compinit
 compinit
 
+PROMPT='[%n@%m %~]$ '
+
 alias ls='ls --color=auto'
