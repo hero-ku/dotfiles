@@ -240,6 +240,16 @@ layout {
     }
 }
 
+blur {
+    passes 2
+}
+
+window-rule {
+    background-effect {
+        blur true
+    }
+}
+
 // Add lines like this to spawn processes at startup.
 // Note that running niri as a session supports xdg-desktop-autostart,
 // which may be more convenient to use.
